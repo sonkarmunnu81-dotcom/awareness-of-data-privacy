@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="DataGuard - Register to take part in the Data Privacy Awareness Survey">
+
+    <title>Register | DataGuard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            <div class="logo-icon">DG</div>
+
+            <div>
+                <strong>Data<span>Guard</span></strong>
+                <small>FIELD STUDY</small>
+            </div>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#study">Study</a></li>
+            <li><a href="index.html#objectives">Objectives</a></li>
+            <li><a href="index.html#privacy">Privacy</a></li>
+            <li><a href="index.html#survey">Survey</a></li>
+
+            <li>
+                <a href="login.html" class="nav-login">Login</a>
+            </li>
+
+            <li>
+                <a href="register.html" class="nav-register">Register</a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+<section class="auth-section">
+
+    <div class="auth-card">
+
+        <span class="badge">JOIN THE STUDY</span>
+
+        <h1>Create your account</h1>
+
+        <p>Register to take part in the Data Privacy Awareness Survey.</p>
+
+        <form id="registerForm">
+
+            <div class="form-field">
+                <label for="fullName">Full name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+            </div>
+
+            <div class="form-field">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="you@college.edu" required>
+            </div>
+
+            <div class="form-field">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Register →</button>
+
+        </form>
+
+        <p class="auth-switch">
+            Already have an account? <a href="login.html">Login here</a>
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+            <h3>Data<span>Guard</span></h3>
+            <p>
+                A field study project focused on improving
+                data privacy awareness among college students.
+            </p>
+        </div>
+
+        <div>
+            <h4>Project</h4>
+            <p>Field Study</p>
+            <p>Data Privacy Awareness</p>
+            <p>College Students</p>
+        </div>
+
+        <div>
+            <h4>Account</h4>
+            <p><a href="login.html">Login</a></p>
+            <p><a href="register.html">Register</a></p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 DataGuard Field Study | Academic Project
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
